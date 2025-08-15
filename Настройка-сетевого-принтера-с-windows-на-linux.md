@@ -73,7 +73,7 @@
 
 ![image](https://user-images.githubusercontent.com/71089228/198329579-0ffedee1-0bfd-413b-84ac-398f88f7ee79.png)
 
-В описании указывывается: MS Publisher Imagesetter
+В описании указывается: MS Publisher Imagesetter
 ![65d00c3854](https://user-images.githubusercontent.com/71089228/206189523-f7c31515-8ebd-40a9-9dac-2aeed8a81f04.png)
 
 7. Сразу можно протестировать печать, при повторном запросе логина и пароля от винды, выключаем антивирусник. Если не помогает нужно переуставить принтер заново, проверив корректность введенных данных:
