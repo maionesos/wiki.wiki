@@ -34,18 +34,13 @@ $ watch systemctl status salt-minion
 ![image](https://user-images.githubusercontent.com/71089228/224010141-853d3faa-c206-4af3-9240-0f85d81a9737.png)
 
 В случае возникновения ошибок в ГИСе можно удалить префикс wine, который находится по пути /home/$USER/.wine
-и скопировать из папки /skel/ "чистый" префикс, на который пойдут наши обновления, применяемые командой **state.apply**
+и скопировать из папки /skel/ "чистый" префикс.
 Выглядит это так:
 <pre>
-$ cd ~
+$ cd
 $ wineserver -k //закрывает все приложения открытые в wine
 $ mv .wine .wine.bak //переименовываем текущую папку с ГИСом, чтобы сохранить её на всякий случай
 $ cp -r /etc/skel/.wine . //копируем из skel наш "чистый" префикс в корневую директорию пользователя
-# env -i salt-call state.apply //применяем обновления
-</pre>
-Если имя учетки отлично от user, то необходима еще одна команда:
-<pre>
-$ yes | cp -r .wine/drive_c/users/user/* .wine/drive_c/users/$USER/
 </pre>
 
 ![image](https://user-images.githubusercontent.com/71089228/224013863-6713da13-df8a-4541-85e7-7a235480bb05.png)
