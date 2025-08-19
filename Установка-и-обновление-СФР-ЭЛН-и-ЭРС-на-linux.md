@@ -29,20 +29,13 @@ https://github.com/Maiones/wiki/blob/master/fss_auto_install_3.sh
 
 Переходим на сайт https://lk.fss.ru/eln.html и скачиваем новую версию программы (**обязательно 32bit**)
 
-Если ФСС установлен в папке .wine:
+**ВНИМАНИЕ! Все действия по обновлению выполняются от учетной записи пользователя.**
 <pre>
-$ winetricks
+$ WINEPREFIX=~/.wine.fss winetricks uninstaller
 </pre>
-Если ФСС установлен в папке .wine.fss:
-<pre>
-$ WINEPREFIX=~/.wine.fss winetricks
-</pre>
-![image](https://user-images.githubusercontent.com/71089228/214589588-5ce853a8-ebd0-4ca9-bdc4-9f6b303a1ff0.png)
+<img width="1122" height="471" alt="image" src="https://github.com/user-attachments/assets/cbc599bf-c95c-4a83-b465-4f9c5d25003a" />
 
 
-![image](https://user-images.githubusercontent.com/71089228/214589698-ee63485b-bfd8-408f-a435-c2d4758e8b97.png)
-
-![image](https://user-images.githubusercontent.com/71089228/214589803-f2426eec-7c2d-496d-ad7b-2c4da2a32f48.png)
 
 ![image](https://user-images.githubusercontent.com/71089228/214589890-994f2fea-c9d6-4e7b-a404-b96fe98abf49.png)
 
