@@ -12,7 +12,7 @@
 <summary>Как установить СФР ЭЛН и ЭРС на linux c нуля.</summary>
 
 Скачиваем скрипт
-https://github.com/Maiones/wiki/blob/master/fss_auto_install_3.sh
+https://github.com/maionesos/wiki/blob/master/fss_auto_install_3.sh
 
 В свойствах скрипт отмечаем - **запуск в качестве программы**
 
