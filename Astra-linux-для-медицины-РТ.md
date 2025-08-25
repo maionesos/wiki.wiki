@@ -118,7 +118,9 @@ _При подключении нескольких сетевых интерф�
 qms-web.rkbrt.ru, *.tatar, 10.*, *.tatar.ru, *.tatarstan.ru, esia.gosuslugi.ru, *.egisz.rosminzdrav.ru, mzrt.ezdrav.ru, operblock.ezdrav.ru
 </pre>
 
-Прокси успешно настроены! Символы в имени и пароле перекодируются utf encode. Для применения настроек необходимо перезапустить пк.
+Прокси успешно настроены! Символы в имени и пароле перекодируются utf encode. 
+
+Для применения настроек необходимо перезапустить пк.
 
 <img width="472" height="619" alt="image" src="https://github.com/user-attachments/assets/a3d44fc9-20cb-4ed3-9b47-7c121a43155d" />
 
