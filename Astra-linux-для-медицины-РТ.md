@@ -37,7 +37,7 @@ md5sum 425ba6ae93a053472e4af4cf84ed4dd1
 
 Администратора (по умолчанию скрыта, нужно будет входить вводя логин учетки в меню авторизации):
 
-![изображение](https://github.com/user-attachments/assets/22bd8127-fa01-47fd-93e3-5b2cace26e04)
+<img width="1026" height="669" alt="image" src="https://github.com/user-attachments/assets/3cbfb4d4-13d9-4315-b2e0-486d5034bbad" />
 
 admin1 
 
@@ -84,13 +84,15 @@ userdel -r user
 
 Открываем **Расширенную конфигурацию сети** - либо из пуска, либо из трея
 
-![image](https://github.com/user-attachments/assets/83404b3a-7b81-44d7-be21-05ce4ca0e53c)
+<img width="549" height="485" alt="image" src="https://github.com/user-attachments/assets/f0293929-2327-46bd-9fd9-0e2ce8010a95" />
 
-![image](https://github.com/user-attachments/assets/11bafac8-0107-4d6c-ae28-27398fcaf486)
+<img width="676" height="504" alt="image" src="https://github.com/user-attachments/assets/6a21aaf1-e97d-42d0-87ed-354fc9b05a62" />
 
-Добавляем адрес IPv4, либо в методе указываем получать адрес по dhcp и перезапускаем ПК.
+Добавляем адрес IPv4 **(при указании ip вручную метод выбираем - вручную)**, либо в методе указываем получать адрес по dhcp и перезапускаем ПК.
 
-![image](https://github.com/user-attachments/assets/22bbbecc-10fe-45e8-807b-32565deb490d)
+<img width="927" height="564" alt="image" src="https://github.com/user-attachments/assets/d84d2c56-e762-4dc8-9d4c-182e524cdca2" />
+
+<img width="926" height="563" alt="image" src="https://github.com/user-attachments/assets/b0ef3acc-be18-4d02-9868-44fe929cd32e" />
 
 _При подключении нескольких сетевых интерфейсов шлюз прописывается только у одного соединения._ 
 
@@ -100,7 +102,7 @@ _При подключении нескольких сетевых интерф�
 
 Запускаем в меню пуск от учетной записи **admin1** - **Прокси и VNC**, далее нас попросят ввести пароль учетной записи admin1.
 
-![image](https://github.com/user-attachments/assets/17847575-7a74-4986-8490-0afb14f9ddf6)
+<img width="514" height="294" alt="image" src="https://github.com/user-attachments/assets/a824916e-f5df-4bf3-af28-afd319e22bf3" />
 
 1. После ввода учетки прокси и пароля, нажимаем на - **Сменить учетку прокси**, чтобы указать её.
 
@@ -108,7 +110,7 @@ _При подключении нескольких сетевых интерф�
 
 3. Кнопка - **Текущие переменные** покажет уже настроенные переменные системы (указанные в /etc/environment)
 
-![image](https://github.com/user-attachments/assets/67bfe0ab-f52e-41ff-b5c7-5808e50095ae)
+<img width="497" height="636" alt="image" src="https://github.com/user-attachments/assets/8e00dd23-0093-47b8-93f7-224a7a5a3a4e" />
 
 Прокси исключения:
 
@@ -118,7 +120,7 @@ qms-web.rkbrt.ru, *.tatar, 10.*, *.tatar.ru, *.tatarstan.ru, esia.gosuslugi.ru, 
 
 Прокси успешно настроены! Символы в имени и пароле перекодируются utf encode. Для применения настроек необходимо перезапустить пк.
 
-![image](https://github.com/user-attachments/assets/e62c9d6f-8bf6-4a82-af95-1d0be9ccf7a8)
+<img width="472" height="619" alt="image" src="https://github.com/user-attachments/assets/a3d44fc9-20cb-4ed3-9b47-7c121a43155d" />
 
 Ранее прописанные прокси учетным записям в **Переменных окружениях**, для применения общесистемных, нужно будет удалить.
 
