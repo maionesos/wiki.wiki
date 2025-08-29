@@ -11,8 +11,19 @@
 <details>
 <summary>Как установить СФР ЭЛН и ЭРС на linux c нуля.</summary>
 
-Скачиваем скрипт
+***
+
+**Скачиваем скрипт:**
+
+Для альт линукс
+
 https://github.com/maionesos/wiki/blob/master/fss_auto_install_3.sh
+
+Для астра линукс (скрипт тестируется, возможны баги, БД ругается на старую версию потому что на астре postgresql-11? :thinking:  )
+
+https://github.com/maionesos/wiki/blob/main/fss_auto_install_astra_1.sh
+
+***
 
 В свойствах скрипт отмечаем - **запуск в качестве программы**
 
