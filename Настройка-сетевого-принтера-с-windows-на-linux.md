@@ -32,7 +32,7 @@
 
 В настройках сетевого экрана пакетные правила:
 
-![image](https://github.com/Maiones/wiki/assets/71089228/0649ca21-4b4e-4656-a6ef-614543796c21)
+<img width="1280" height="954" alt="image" src="https://github.com/user-attachments/assets/c1d2a2b6-9564-407e-814c-dbdd6c20c549" />
 
 Порты: 445, 135
 Сделать сеть доверенной (либо, если пк в разных подсетях, указать конкретный ip и маску принтера на линуксе)
