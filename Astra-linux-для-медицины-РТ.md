@@ -2,9 +2,9 @@
 
 **! Данные образы не предназначены для ПАКСов (обращаться за образом в ростелеком/help tatar)**
 
-**Обычный образ на 80 Gb (BIOS/UEFI)**: http://10.11.128.115/doc/ICL-pc-ASTRA/astra-6-2025-03-14-14-img.tar.gz
+**Обычный образ на 80 Gb (BIOS/UEFI)**: http://10.11.128.115/doc/ICL-pc-ASTRA/astra-7-2025-09-29-07-img.tar.gz
 
-md5sum f1b83f0a501bcb1d6f1039ba4dcd6300
+md5sum b002045225c868e24cb1e0cbbc4066b1
 
 **Образ с Alt linux sp8 и Astra linux на 240 Gb (UEFI)**: http://10.11.128.115/doc/ICL-pc-ASTRA/alt-astra-2-2024-10-07-10-img.tar.gz
 
