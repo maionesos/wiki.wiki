@@ -124,4 +124,5 @@ systemctl restart sssd
 <pre>
 cp /var/opt/cprocsp/users/user/stores /var/opt/cprocsp/users/domen.user/stores
 chown domen:domen -R /var/opt/cprocsp/users/domen.user/stores
+chmod 775 /var/opt/cprocsp/users/domen.user/stores/my.sto
 </pre>
