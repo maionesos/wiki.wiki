@@ -118,3 +118,10 @@ entry_cache_timeout = 14400
 <pre>
 systemctl restart sssd
 </pre>
+
+# Ошибки
+1) Не видны хранилища сертификатов пользователя - можно скопировать из хранилища user
+<pre>
+cp /var/opt/cprocsp/users/user/stores /var/opt/cprocsp/users/domen.user/stores
+chown domen:domen -R /var/opt/cprocsp/users/domen.user/stores
+</pre>
