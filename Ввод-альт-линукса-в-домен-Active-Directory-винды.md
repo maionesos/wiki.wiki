@@ -41,7 +41,7 @@ greeter-hide-users = false
 
 Ввод в домен:
 <pre>
-# /usr/sbin/system-auth write ad мой.домен имя_лин_пк рабочая_группа имя_пользователя пароль
+# /usr/sbin/system-auth write ad мой.домен имя_лин_пк NetBIOS_имя_домена имя_пользователя пароль
 </pre>
 
 Файл-маркер чтобы обновы не трогали samba (проверяет salt):
