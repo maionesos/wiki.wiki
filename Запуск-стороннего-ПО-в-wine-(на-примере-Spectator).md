@@ -1,0 +1,27 @@
+Для работы Spectator требуется создать префикс х32
+
+Поочередно выполняем команды для в терминале от пользователя для создания префикса и установки необходимых компонентов:
+<pre>
+WINEPREFIX=~/.wine.spec WINEARCH=win32 wine wineboot
+WINEPREFIX=~/.wine.spec winetricks mdac28
+WINEPREFIX=~/.wine.spec winetricks jet40
+echo disable > .wine.spec/.update-timestamp
+</pre>
+
+Префикс для программы создан, остается установить в него MS Office (берем 2007 х32), т.к. spectator выгружает доки в excel:
+
+Запускаем установщик в префикс, выбираем setup.exe из папки с офисом:
+<pre>
+WINEPREFIX=~/.wine.spec winetricks uninstall
+</pre>
+
+Саму папку spectator с программой помещаем по пути (вместо $USER вписать имя пользователя):
+
+**/home/$USER/.wine/drive_c/**
+
+Для того, чтобы запустить программу нужно создать значок запуска и указать в команде (вместо $USER вписать имя пользователя)
+
+То есть он будет запускать _./Spectator.exe_ из директории которую мы указали _/d 'c:\spectator\'_
+
+**env WINEPREFIX=/home/$USER/.wine.spec wine start /d 'c:\spectator\' ./Spectator.exe**
+
