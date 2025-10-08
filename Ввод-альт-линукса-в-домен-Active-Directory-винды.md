@@ -2,7 +2,7 @@
 
 ### Ввод в домен скриптом (тестируется):
 
-https://github.com/Maiones/wiki/blob/master/ad_domen.sh
+https://github.com/maionesos/wiki/blob/main/ad_domen.sh
 
 ### Пошаговый ввод в домен:
 
