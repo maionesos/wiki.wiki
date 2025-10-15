@@ -14,7 +14,7 @@ echo disable > .wine.spec/.update-timestamp
 
 Запускаем установщик в префикс, выбираем setup.exe из папки с офисом:
 <pre>
-WINEPREFIX=~/.wine.spec winetricks uninstall
+WINEPREFIX=~/.wine.spec winetricks uninstaller
 </pre>
 
 Саму папку spectator с программой помещаем по пути (вместо $USER вписать имя пользователя):
