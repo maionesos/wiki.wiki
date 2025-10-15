@@ -17,6 +17,9 @@ echo disable > .wine.spec/.update-timestamp
 WINEPREFIX=~/.wine.spec winetricks uninstaller
 </pre>
 
+<img width="868" height="429" alt="image" src="https://github.com/user-attachments/assets/eb4a7eef-dceb-4df6-b93c-ddf96e4939a5" />
+
+
 Саму папку spectator с программой помещаем по пути (вместо $USER вписать имя пользователя):
 
 **/home/$USER/.wine/drive_c/**
