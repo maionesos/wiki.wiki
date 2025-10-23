@@ -126,3 +126,8 @@ cp /var/opt/cprocsp/users/user/stores /var/opt/cprocsp/users/domen.user/stores
 chown domen:domen -R /var/opt/cprocsp/users/domen.user/stores
 chmod 775 /var/opt/cprocsp/users/domen.user/stores/my.sto
 </pre>
+
+2) Не открываются документы с разных серверных шар, именно MS Office в WPS
+<pre>
+Нужно добавить доменных пользователей в группу fuse
+</pre>
