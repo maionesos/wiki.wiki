@@ -117,7 +117,7 @@ _При подключении нескольких сетевых интерф�
 Прокси исключения:
 
 <pre>
-qms-web.rkbrt.ru, *.tatar, 10.*, *.tatar.ru, *.tatarstan.ru, esia.gosuslugi.ru, *.egisz.rosminzdrav.ru, mzrt.ezdrav.ru, operblock.ezdrav.ru
+qms-web.rkbrt.ru, *.tatar, 10.*, *.tatar.ru, *.tatarstan.ru, esia.gosuslugi.ru, nr.egisz.rosminzdrav.ru, mzrt.ezdrav.ru, operblock.ezdrav.ru
 </pre>
 
 Прокси успешно настроены! Символы в имени и пароле перекодируются utf encode. 
