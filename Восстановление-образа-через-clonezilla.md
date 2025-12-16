@@ -1,3 +1,14 @@
+<details><summary> Eсли снимается образ для лин пк для своего образа</summary>
+Eсли снимается образ для лин пк для своего образа, то перед тем, как запустить клон зиллу нужно выполнить на пк скрипты, которые почистят систему 
+
+https://github.com/maionesos/wiki/blob/main/clean_sys_before_filezilla_alt.sh
+
+https://github.com/maionesos/wiki/blob/main/clean_sys_before_filezilla_astra.sh
+
+</details>
+
+##################################################################
+
 Образ клонзилы:
 http://10.11.128.115/doc/ICL-pc/clonezilla-live-3.1.1-27-amd64.iso
 
