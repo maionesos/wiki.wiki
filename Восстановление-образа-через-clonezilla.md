@@ -1,4 +1,7 @@
-<details><summary> Eсли снимается образ для лин пк для своего образа</summary>
+```diff
+- Eсли самостоятельно снимается образ с лин пк!
+```
+<details><summary>жмяк</summary>
 Перед тем, как запустить клон зиллу для снятия образа нужно выполнить на пк скрипты, которые почистят систему:
 
 https://github.com/maionesos/wiki/blob/main/clean_sys_before_filezilla_alt.sh
