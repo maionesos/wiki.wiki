@@ -141,18 +141,10 @@ apt install "/путь_до_пакета/пакет.deb"
 
 sudo anydesk-global-settings
 
-### Поменять hostname пк (не работает с ГИСом):
+### Поменять hostname пк:
 
-Если в окне информации из меню пуск, будет указано корректное имя в системе управления (для обновления пк): 
+Можно поменять через терминал от рута запустив скрипт по пути (после выполнения нужен ребут пк)
 
-aamedpc....
-
-![image](https://github.com/user-attachments/assets/e2c710a0-6e44-4a05-abed-0e92fdadd95f)
-
-то через терминал:
-
-`echo 'test-new-hostname' > /etc/hostname`
-
-Ребут
-
-Имя компьютера должно поменяться.
+<pre>
+/usr/bin/change_hostname.sh
+</pre>
