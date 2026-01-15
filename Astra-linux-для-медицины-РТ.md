@@ -4,9 +4,19 @@
 
 **! Данные образы не предназначены для ПАКСов (обращаться за образом в ростелеком/help tatar)**
 
-**Обычный образ на 80 Gb (BIOS/UEFI)**: http://10.11.128.115/doc/ICL-pc-ASTRA/astra-7-2025-09-29-07-img.tar.gz
+**Стабильный образ на 80 Gb (BIOS/UEFI)**: http://10.11.128.115/doc/ICL-pc-ASTRA/astra-7-2025-09-29-07-img.tar.gz
 
 md5sum b002045225c868e24cb1e0cbbc4066b1
+
+**Обновленный до 1.7.8 образ на 80 Gb (BIOS/UEFI)**: http://10.11.128.115/doc/ICL-pc-ASTRA/astra-9-2026-01-14-09-img.tar.gz
+
+* не тестировано в связке с nexmed
+
+* ядро 6.1.141-1-generic
+
+* более защищенный
+
+md5sum 2c064642380da993e180be0ef06ddd54
 
 **Образ с Alt linux sp8 и Astra linux на 240 Gb (UEFI)**: http://10.11.128.115/doc/ICL-pc-ASTRA/alt-astra-2-2024-10-07-10-img.tar.gz
 
