@@ -18,10 +18,6 @@ md5sum b002045225c868e24cb1e0cbbc4066b1
 
 md5sum 32c52efb51592f899070b2c53a7ee57e
 
-**Образ с Alt linux sp8 и Astra linux на 240 Gb (UEFI)**: http://10.11.128.115/doc/ICL-pc-ASTRA/alt-astra-2-2024-10-07-10-img.tar.gz
-
-md5sum 425ba6ae93a053472e4af4cf84ed4dd1
-
 Восстановление из образа аналогично альту - через clonezilla.
 
 0) Застава установлена уже.
