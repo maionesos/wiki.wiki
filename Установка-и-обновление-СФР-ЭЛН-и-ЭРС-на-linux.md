@@ -110,17 +110,38 @@ $ WINEPREFIX=~/.wine.fss winetricks uninstaller
 </details>
 
 <details>
+
 <summary>Бекап и восстановление БД postgresql на линукс пк.</summary>
-(имеются ошибки при восстановлении БД; Нельзя восстановить две бд с один именем для ЭЛИ и ЭРС, нужно давать им разные имена?)
+(Нельзя восстановить две БД с один именем для ЭЛН и ЭРС, нужно давать им разные имена.)
 
+Восстанавливаем бекап БД с винды:
 
-Бекап:
+Делаем бекап новой БД на винде:
 <pre>
-$ pg_dump -p 5432 -U fss -F c -b -v -f "/tmp/fss.bacup" fss
+cd C:\postgresql10\bin
+pg_dump -p 5432 -U postgres -d fss > C:\fss_backup_new.sql
 </pre>
-Восстановление:
+
+Делаем бекап старой базы на линуксе (если она была):
 <pre>
-$ pg_restore -p 5433 -U fss -d fss -v "/home/user/fss.bacup"
+pg_dump -p 5433 -U postgres -d fss > /home/user/fss_backup_old.sql
 </pre>
+
+Удаляем старую базу
+<pre>
+psql -p 5433 -U postgres -c "DROP DATABASE fss;"
+</pre>
+
+Создаём пустую базу для восстановления
+<pre>
+psql -p 5433 -U postgres -c "CREATE DATABASE fss WITH ENCODING='UTF-8';"
+</pre>
+
+Восстанавливаем БД
+<pre>
+psql -p 5433 -U postgres -d fss -f /tmp/fss_backup_new.sql 
+</pre>
+
+Точно так же, можно восстанавливать БД с линукса на линукс.
 
 </details>
