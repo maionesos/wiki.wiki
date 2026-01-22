@@ -1,9 +1,12 @@
 Создаем файл, где будет храниться учётка и пароль, с помощью которых мы получаем доступ:
 
-/etc/samba/sambacreds
+nano /etc/samba/sambacreds
 
 username=shara_user
 password=qwerty123
+
+Изменяем права папки:
+chmod 600 /etc/samba/sambacreds
 
 Добавляем строчку в nano /etc/fstab где:
 
