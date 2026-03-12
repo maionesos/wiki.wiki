@@ -59,7 +59,7 @@ $ WINEPREFIX=~/.wine.fss winetricks uninstaller
 
 ![image](https://user-images.githubusercontent.com/71089228/214589890-994f2fea-c9d6-4e7b-a404-b96fe98abf49.png)
 
-Выбираем новую версию ФСС:
+Выбираем новую версию ФСС (64 разрядности):
 
 ![image](https://user-images.githubusercontent.com/71089228/214590122-98b694ba-66c5-4848-91a2-21081d6767cd.png)
 
