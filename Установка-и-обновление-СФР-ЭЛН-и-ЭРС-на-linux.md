@@ -137,7 +137,7 @@ psql -p 5433 -U postgres -c "DROP DATABASE fss;"
 psql -p 5433 -U postgres -c "CREATE DATABASE fss WITH ENCODING='UTF-8';"
 </pre>
 
-Восстанавливаем БД
+Восстанавливаем БД (лучше через скрипт установки СФР)
 <pre>
 psql -p 5433 -U postgres -d fss -f /tmp/fss_backup_new.sql 
 </pre>
