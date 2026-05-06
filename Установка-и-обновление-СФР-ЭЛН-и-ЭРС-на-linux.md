@@ -47,7 +47,7 @@ https://github.com/maionesos/wiki/blob/main/fss_auto_install_astra_1.sh
 <details>
 <summary>Как обновить СФР ЭЛН и ЭРС на linux.</summary>
 
-Переходим на сайт https://lk.fss.ru/eln.html и скачиваем новую версию программы (**обязательно 32bit**)
+Переходим на сайт https://lk.fss.ru/eln.html и скачиваем новую версию программы (**обязательно 64bit**)
 
 **ВНИМАНИЕ! Все действия по обновлению выполняются от учетной записи пользователя.**
 <pre>
