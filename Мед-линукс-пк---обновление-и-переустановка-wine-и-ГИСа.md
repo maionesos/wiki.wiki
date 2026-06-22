@@ -10,7 +10,7 @@ $ systemctl status salt-minion
 </pre>
 ![image](https://user-images.githubusercontent.com/71089228/224006306-6d0e0834-50d0-4783-aba9-f2b8b5039415.png)
 
-Проверяем службу в режиме реального времени (будет видно обновляется ли Альт):
+Проверяем службу в режиме реального времени:
 <pre>
 $ watch systemctl status salt-minion
 </pre>
@@ -29,7 +29,7 @@ $ watch systemctl status salt-minion
 <pre>
 # env -i salt-call state.apply
 </pre>
-После успешного получения обноления выйдет данное окно, значение **Failed: 0**, говорит о том, что ошибко не было:
+После успешного получения обновления выйдет данное окно, значение **Failed: 0**, говорит о том, что ошибок не было:
 
 ![image](https://user-images.githubusercontent.com/71089228/224008619-dceb8205-6d57-4f92-ac72-b5d08ab8d9ad.png)
 
