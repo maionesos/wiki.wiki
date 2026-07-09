@@ -50,9 +50,15 @@ https://github.com/maionesos/wiki/blob/main/fss_auto_install_astra_1.sh
 Переходим на сайт https://lk.fss.ru/eln.html и скачиваем новую версию программы (**обязательно 64bit**)
 
 **ВНИМАНИЕ! Все действия по обновлению выполняются от учетной записи пользователя.**
+Запустить установку программы:
 <pre>
 $ WINEPREFIX=~/.wine.fss winetricks uninstaller
 </pre>
+Либо другой командой:
+<pre>
+$ WINEPREFIX=~/.wine.fss wine /путь_до_файла/новый_фсс.exe
+</pre>
+
 <img width="1122" height="471" alt="image" src="https://github.com/user-attachments/assets/cbc599bf-c95c-4a83-b465-4f9c5d25003a" />
 
 
