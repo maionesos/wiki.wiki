@@ -4,11 +4,11 @@
 
 **! Данные образы не предназначены для ПАКСов (обращаться за образом в ростелеком/help tatar)**
 
-**Стабильный образ на 80 Gb (BIOS/UEFI)**: http://10.11.128.115/doc/ICL-pc-ASTRA/astra-8-2026-01-15-06-img.tar.gz
+**Стабильный образ на 80 Gb (BIOS/UEFI)**: https://10.224.25.201/doc/ICL-pc-ASTRA/astra-8-2026-01-15-06-img.tar.gz
 
 md5sum 32c52efb51592f899070b2c53a7ee57e
 
-**Обновленный до 1.7.10 образ на 80 Gb (BIOS/UEFI)**: http://10.11.128.115/doc/ICL-pc-ASTRA/astra-9-2026-05-21-11-img.tar.gz
+**Обновленный до 1.7.10 образ на 80 Gb (BIOS/UEFI)**: https://10.224.25.201/doc/ICL-pc-ASTRA/astra-9-2026-05-21-11-img.tar.gz
 
 md5sum 029a8dbd2f3865e5c2610a2b97811664
 
