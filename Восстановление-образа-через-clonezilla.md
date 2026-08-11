@@ -13,9 +13,9 @@ https://github.com/maionesos/wiki/blob/main/clean_sys_before_filezilla_astra.sh
 ##################################################################
 
 Образ клонзилы:
-http://10.11.128.115/doc/Clone-Zilla/clonezilla-live-3.1.1-27-amd64.iso
+https://10.224.25.201/doc/Clone-Zilla/clonezilla-live-3.1.1-27-amd64.iso
 
-* С помощью [usbit.zip](http://10.11.128.115/doc/Clone-Zilla/usbit.zip) делаем из этого загрузочную флешку http://10.11.128.115/doc/Clone-Zilla/clonezilla-live-3.1.1-27-amd64.iso
+* С помощью [usbit.zip](https://10.224.25.201/doc/Clone-Zilla/usbit.zip) делаем из этого загрузочную флешку https://10.224.25.201/doc/Clone-Zilla/clonezilla-live-3.1.1-27-amd64.iso
 
 * Распаковываем и расшариваем
 
