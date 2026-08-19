@@ -23,9 +23,11 @@
 
 https://github.com/maionesos/wiki/blob/master/fss_auto_install_3.sh
 
-Для астра линукс (скрипт тестируется, возможны баги, БД ругается на старую версию потому что на астре postgresql-11? :thinking:  )
+Для астра линукс (БД ругается на старую версию потому хотя на астре postgresql-11 :thinking:  )
 
-https://github.com/maionesos/wiki/blob/main/fss_auto_install_astra_1.sh
+https://github.com/maionesos/wiki/blob/main/fss_auto_install_astra.sh
+
+Скрипт для астры требует наличие скачанного ФСС в загрузках! 
 
 ***
 
